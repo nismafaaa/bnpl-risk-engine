@@ -1,0 +1,25 @@
+# Tabby-Risk-Engine Requirements
+# Core ML Libraries
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Deep Learning
+torch>=2.0.0
+
+# Gradient Boosting
+catboost>=1.2.0
+
+# Data Generation
+faker>=19.0.0
+
+# Orchestration (Airflow)
+apache-airflow>=2.7.0
+
+# Visualization & Monitoring
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.66.0
+python-dateutil>=2.8.0
